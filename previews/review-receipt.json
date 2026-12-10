@@ -1,0 +1,123 @@
+{
+  "projection": {
+    "active_harmonic_order": 12,
+    "bounds_max": [
+      0.10527999699115753,
+      0.26589998602867126,
+      0.2281399965286255
+    ],
+    "bounds_min": [
+      -0.10527999699115753,
+      0.0,
+      -0.20051999390125275
+    ],
+    "camera_aspect": 1.0,
+    "camera_distance": 0.7713214755058289,
+    "camera_fit_margin": 1.0800000429153442,
+    "camera_target": [
+      0.0,
+      0.13294999301433563,
+      0.01381000131368637
+    ],
+    "colors": "canonical-SurfaceReading",
+    "field_representation": "QuantizedMesh",
+    "holo_segment_count": 21,
+    "lighting": {
+      "ambient_intensity": 0.44999998807907104,
+      "clear_color": [
+        0.3400000035762787,
+        0.3400000035762787,
+        0.3400000035762787,
+        1.0
+      ],
+      "direct_intensity": 1.7999999523162842,
+      "environment_additive_fallback_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sun_direction": [
+        0.40824830532073975,
+        0.8164966106414795,
+        0.40824830532073975
+      ]
+    },
+    "materials": "canonical-MAT1",
+    "normals": "authored",
+    "requested_camera_distance": 0.7713214755058289,
+    "screen_space_ao_available": true,
+    "screen_space_ao_radius_m": 0.05000000074505806,
+    "screen_space_ao_samples": 12,
+    "screen_space_ao_strength": 0.75,
+    "shadows_available": true,
+    "tangents": "absent-renderer-derived",
+    "texture_coordinates": "absent",
+    "triangle_count": 11808,
+    "vertex_count": 5986,
+    "vertical_tan_half_fov": 0.4142135679721832
+  },
+  "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
+  "schema": "synth.native-10d-preview/v1",
+  "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
+  "source": {
+    "bytes": 188480,
+    "path": "\\\\?\\C:\\github\\eco-intent\\ptilinopus-magnificus\\dist\\ptilinopus-magnificus.10d",
+    "sha256": "6d37226219c4d33bc0c4be47ac661f5aa4e81c488b647963132c054d0dabf8e2"
+  },
+  "textures": {
+    "status": "no HMC supplied; renderer fallback textures may be used"
+  },
+  "views": [
+    {
+      "bytes": 154673,
+      "camera_distance_applied": 0.7713214755058289,
+      "camera_distance_requested": 0.7713214755058289,
+      "camera_pitch": 0.2800000011920929,
+      "camera_target": [
+        0.0,
+        0.13294999301433563,
+        0.01381000131368637
+      ],
+      "camera_yaw": 0.7200000286102295,
+      "file": "three-quarter-view-assumed.png",
+      "height": 2048,
+      "sha256": "a842ad476c238affa5907f876f2728841e67e74194789a95642c75c0c9016097",
+      "width": 2048
+    },
+    {
+      "bytes": 178256,
+      "camera_distance_applied": 0.7713214755058289,
+      "camera_distance_requested": 0.7713214755058289,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.13294999301433563,
+        0.01381000131368637
+      ],
+      "camera_yaw": 1.5707963705062866,
+      "file": "side-view-assumed.png",
+      "height": 2048,
+      "sha256": "f7d3b87f7c27dda44901d62e19370e27153f6664b0bbfb681f109c875432bc54",
+      "width": 2048
+    },
+    {
+      "bytes": 163452,
+      "camera_distance_applied": 0.7713214755058289,
+      "camera_distance_requested": 0.7713214755058289,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.13294999301433563,
+        0.01381000131368637
+      ],
+      "camera_yaw": 0.0,
+      "file": "front-view-assumed.png",
+      "height": 2048,
+      "sha256": "8bd679fab5912d9221ec3a8e468abcc58ec7a0824a07ea80d349b1fa4ca8d19f",
+      "width": 2048
+    }
+  ],
+  "work_packet": "TW-20",
+  "slug": "ptilinopus-magnificus",
+  "inspected_by_generator": false
+}

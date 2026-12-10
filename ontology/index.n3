@@ -1,0 +1,6 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+<https://ecopunk.org/entity/taxa/ptilinopus-magnificus> a eco:AvianSpecimen ;
+    dct:title "Wompoo fruit-dove (Ptilinopus magnificus)" ;
+    eco:primaryTaxon <https://ecopunk.org/entity/taxa/ptilinopus-magnificus#taxon> .
