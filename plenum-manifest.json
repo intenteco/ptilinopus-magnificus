@@ -1,7 +1,7 @@
 {
   "schema_version": "yaml-ld-q42/v2",
   "asset_schema": "hmc-asset-schema/v2",
-  "@id": "https://ecopunk.org/entity/taxa/ptilinopus-magnificus",
+  "@id": "https://ns.civics.au/ecopunk/entity/taxa/ptilinopus-magnificus",
   "slug": "ptilinopus-magnificus",
   "title": "Wompoo fruit-dove (Ptilinopus magnificus)",
   "source_repo": "eco-intent",

@@ -1,5 +1,5 @@
 schema: "yaml-ld-q42/v2"
-"@id": "https://ecopunk.org/entity/taxa/ptilinopus-magnificus"
+"@id": "https://ns.civics.au/ecopunk/entity/taxa/ptilinopus-magnificus"
 "@type": "HypermediaAssetManifest"
 name: "ptilinopus-magnificus"
 slug: "ptilinopus-magnificus"
@@ -36,3 +36,18 @@ maturity_tier: "M0"
 provenance:
   was_derived_from: "urn:sha256:d45a901dd2803706e6231edcdfef61de89269a9af733e974f34523c780b99f17"
   pre_upgrade_sha256: "d45a901dd2803706e6231edcdfef61de89269a9af733e974f34523c780b99f17"
+
+spatial_boundaries:
+  aabb_min_m: [-0.1053, 0.0, -0.2005]
+  aabb_max_m: [0.1053, 0.2659, 0.2281]
+  coordinate_frame: "right_handed_y_up_meters"
+
+multi_scale_layers:
+  - "L0Continuum"
+  - "L1RigidArticulatedPgaXpbd"
+  - "L2SoftBodyFluid"
+  - "L3MolecularChemical"
+  - "L4CellularBiological"
+  - "L5EcologicalGeomorphic"
+  - "L6QuantumPhysics"
+human_review_status: "PENDING_HUMAN_REVIEW"

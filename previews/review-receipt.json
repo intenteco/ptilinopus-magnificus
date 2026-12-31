@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 188480,
-    "path": "\\\\?\\C:\\github\\eco-intent\\ptilinopus-magnificus\\dist\\ptilinopus-magnificus.10d",
+    "path": "\\/?/<workspace>/eco-intent/ptilinopus-magnificus/dist/ptilinopus-magnificus.10d",
     "sha256": "6d37226219c4d33bc0c4be47ac661f5aa4e81c488b647963132c054d0dabf8e2"
   },
   "textures": {
