@@ -19,7 +19,7 @@
       0.13294999301433563,
       0.01381000131368637
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 21,
     "lighting": {
@@ -50,8 +50,8 @@
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
     "triangle_count": 11808,
     "vertex_count": 5986,
     "vertical_tan_half_fov": 0.4142135679721832
@@ -60,16 +60,19 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 188480,
-    "path": "\\/?/<workspace>/eco-intent/ptilinopus-magnificus/dist/ptilinopus-magnificus.10d",
-    "sha256": "6d37226219c4d33bc0c4be47ac661f5aa4e81c488b647963132c054d0dabf8e2"
+    "bytes": 1791360,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\ptilinopus-magnificus\\subd\\export\\ptilinopus-magnificus-pbr.10d",
+    "sha256": "6ff980883a01099bb59b462ea6cc163d943566b7e36d72a20f4b8cd39cf8b182"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 154673,
+      "bytes": 4809529,
       "camera_distance_applied": 0.7713214755058289,
       "camera_distance_requested": 0.7713214755058289,
       "camera_pitch": 0.2800000011920929,
@@ -81,11 +84,11 @@
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "a842ad476c238affa5907f876f2728841e67e74194789a95642c75c0c9016097",
+      "sha256": "ed9d3164ea80e5b120a4d97bcc36f760045a5e0024ed18630a8da057b51d0c8a",
       "width": 2048
     },
     {
-      "bytes": 178256,
+      "bytes": 4806971,
       "camera_distance_applied": 0.7713214755058289,
       "camera_distance_requested": 0.7713214755058289,
       "camera_pitch": 0.11999999731779099,
@@ -97,11 +100,11 @@
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "f7d3b87f7c27dda44901d62e19370e27153f6664b0bbfb681f109c875432bc54",
+      "sha256": "a6de12de182cdee69643dac4de40c5c69f8a7f495ee82aab4501e12a74b9d21a",
       "width": 2048
     },
     {
-      "bytes": 163452,
+      "bytes": 4771508,
       "camera_distance_applied": 0.7713214755058289,
       "camera_distance_requested": 0.7713214755058289,
       "camera_pitch": 0.11999999731779099,
@@ -113,11 +116,8 @@
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "8bd679fab5912d9221ec3a8e468abcc58ec7a0824a07ea80d349b1fa4ca8d19f",
+      "sha256": "56c77b31618ec3e8d0b57911409eb9619ee6e3c1943fb3733228076958ea6f5f",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-20",
-  "slug": "ptilinopus-magnificus",
-  "inspected_by_generator": false
+  ]
 }
