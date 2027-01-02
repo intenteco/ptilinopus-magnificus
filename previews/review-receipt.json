@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1488576,
-    "path": "\\\\?\\C:\\github\\eco-intent\\ptilinopus-magnificus\\dist\\ptilinopus-magnificus-pbr.10d",
+    "path": "ptilinopus-magnificus/dist/ptilinopus-magnificus-pbr.10d",
     "sha256": "810417eb380b81e14ead499ea56b61a4f7920ed62df28679e38459cbc84407be"
   },
   "textures": {
     "asset_key": "outputs/ptilinopus-magnificus-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\github\\eco-intent\\ptilinopus-magnificus\\dist\\ptilinopus-magnificus.hmc",
+    "hmc_path": "ptilinopus-magnificus/dist/ptilinopus-magnificus.hmc",
     "hmc_sha256": "c22c4a452d88bab8050e9a13f1d1c7794ea180deaba18ea04dc9bc6307fa508b",
     "requested": 2,
     "resident": 2
